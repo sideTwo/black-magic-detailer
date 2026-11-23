@@ -2,6 +2,10 @@
 
 Stand: 23.11.2026. Diese Datei und die aktuellen Quelldateien haben Vorrang vor älteren, teils überholten Einträgen in README/AGENTS. Die Website läuft ohne Verbindung zu einem ChatGPT-/Codex-Account. Nur für neue KI-Generierung wäre ein eigener Zugang zum jeweiligen Werkzeug nötig.
 
+## Porträtkorrektur vom 23.11.2026
+
+Im Tim-Abschnitt auf Bilals Wunsch wieder das stehende Porträt (assets/tim-portrait-rekonstruiert-v2.webp) statt des Polierfotos. Nur Bildquelle/Alttext geändert, Layout und übrige Bilder/Filme unverändert. Browser 1440/390 und zwei bestehende Medien-/Assetprüfungen bestanden.
+
 ## Aktuelle Änderung vom 23.11.2026
 
 - Bilal überlässt die Umsetzung nach drei Vorschlägen Codex und erlaubt Bearbeitung/originalnahe Neugenerierung. Gewählt: ruhige große Gesamtansicht als Liebhaberfahrzeug, dazu Innenraum, Felge und echtes Lackdetail.
