@@ -92,3 +92,7 @@ Vor jedem Push `git fetch origin`, Stand vergleichen, nie Force-Push. Push auf `
 - Domainauftrag `black-magic-detailer.de`: KAS/DNS-Status noch klären. GitHub Pages ist die bestätigte Vorschau; kein abgeschlossener Domain-Launch behauptet.
 - Kontaktablauf führt derzeit zu WhatsApp. Eine spätere Umstellung auf ein echtes Formular muss zum tatsächlichen Hoster passen; keine fertige PHP-Anbindung behaupten.
 - Lokale Rohfotos, generierte PNG-Master, Prompts und das gemeinsame Obsidian-Brain liegen zusätzlich auf Bilals Rechner außerhalb dieses Repos. Diese Dateien bleiben nach dem Accountwechsel lokal verfügbar, sind aber nicht alle öffentlich hochgeladen. Die Website selbst ist vollständig aus dem Repository wiederherstellbar. Rohfotos mit Kennzeichen und Zugangsdaten nicht ins öffentliche Repository kopieren.
+
+## Shirtlogo vom 23.11.2026
+
+Auf Bilals Wunsch das vorhandene Black-Magic-Logo klein auf Tims linke Brust retuschiert. Neue Datei assets/tim-portrait-shirtlogo-v3.webp im Tim-Abschnitt und Kontaktporträt. Ursprüngliches Porträt erhalten; keine Animation geändert. Integriertes image_gen, PNG-Master privat im Codex-Arbeitsbereich, WebP 1086 × 1448.
