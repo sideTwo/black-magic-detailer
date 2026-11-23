@@ -34,35 +34,15 @@
   document.addEventListener('focusin',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target))closeMenu()});
   mobileMenu.addEventListener('change',()=>closeMenu(mobileMenu.matches&&nav.contains(document.activeElement)));
 
-  const compare=document.querySelector('.compare-range');
-  function updateCompare(){
-    const value=Number(compare.value);
-    compare.parentElement.style.setProperty('--split',`${value}%`);
-    compare.setAttribute('aria-valuetext',`${value} Prozent Vorher, ${100-value} Prozent Nachher`);
-  }
-  compare.addEventListener('input',updateCompare);
-  function moveCompare(e){
-    const rect=compare.getBoundingClientRect();
-    compare.value=Math.round(Math.max(0,Math.min(100,(e.clientX-rect.left)/rect.width*100)));
-    updateCompare();
-  }
-  compare.addEventListener('pointerdown',e=>{
-    if(e.button!==0)return;
-    e.preventDefault();compare.focus({preventScroll:true});compare.setPointerCapture(e.pointerId);moveCompare(e);
-  });
-  compare.addEventListener('pointermove',e=>{if(compare.hasPointerCapture(e.pointerId))moveCompare(e)});
-  compare.addEventListener('pointerup',e=>{if(compare.hasPointerCapture(e.pointerId)){moveCompare(e);compare.releasePointerCapture(e.pointerId)}});
-  updateCompare();
-
   const gallery=document.getElementById('project-gallery');
   const galleryImage=document.getElementById('gallery-image');
   const galleryOriginal=document.getElementById('gallery-original');
   const projectGalleries={
-    classic:{title:'Mercedes-Benz 190 E',photos:[
-      ['mercedes-profile-rekonstruiert-v2','Die Linien bleiben. Der Glanz kommt zurück.','Seitliche Ansicht des weißen Mercedes-Benz 190 E'],
-      ['mercedes-paint-rekonstruiert-v2','Lichtreflexionen auf der Motorhaube.','Weiße Motorhaube mit klaren Lichtreflexionen'],
-      {before:['mercedes-innenraum-vorher-original-v1','Verschmutzter Fahrerbereich des Mercedes-Benz 190 E vor der Reinigung'],after:['mercedes-innenraum-nachher-original-v1','Mercedes-Benz 190 E mit gereinigten karierten Sitzen und Innenraum'],caption:'Innenraum: vor und nach der Reinigung. Aus unterschiedlichen Blickwinkeln fotografiert.'},
-      {before:['tankmulde-vorher-original-v1','Verschmutzte Tankmulde des weißen Mercedes-Benz 190 E vor der Reinigung'],after:['tankmulde-nachher-original-v1','Dieselbe Tankmulde des Mercedes-Benz 190 E nach der Reinigung'],caption:'Dieselbe Tankmulde vor und nach der Reinigung. Zwei Originalaufnahmen von Tim.'}
+    classic:{title:'Mercedes-Benz · Liebhaberfahrzeug',photos:[
+      ['benz-liebhaber-aussen-retusche-v1','Ein Liebhaberfahrzeug im Ganzen. Außenaufnahme dezent KI-nachbearbeitet; Kennzeichen neutralisiert.','Dunkelblaues Mercedes-Benz Cabriolet mit Stoffverdeck und silbernen Felgen'],
+      ['benz-liebhaber-innenraum-original-v1','Leder, Holz und der eigene Charakter dieses Innenraums. Originalaufnahme von Tim.','Mercedes-Innenraum mit Holzlenkrad, Holzkonsole und schwarzem Leder','original'],
+      ['benz-liebhaber-felge-original-v1','Felge und V12-Emblem im Detail. Originalaufnahme von Tim.','Silberne Felge und V12-Emblem am dunkelblauen Mercedes','original'],
+      ['benz-liebhaber-lack-original-v1','Lackunterschied unter der Prüfleuchte: eine Originalaufnahme von Tim.','Dunkler Lack mit unterschiedlich ausgeprägten Waschspuren unter der Prüfleuchte','original']
     ]},
     bmw:{title:'BMW · Innenraum & Felgen',photos:[
       ['bmw-suv-felge-20261116-rekonstruiert-v2','Die Felge im Detail.','Nahaufnahme einer gereinigten zweifarbigen BMW-Felge'],

@@ -40,13 +40,21 @@ test('Both paint comparisons open as complete pairs with genuine, existing asset
   assert.equal(f.element('gallery-count').textContent,'02 / 02');
   f.press('ArrowRight');assert.equal(f.element('gallery-count').textContent,'01 / 02');
 });
-test('Classic interior and fuel recess pairs coexist with single photos and reset their labels',()=>{
-  const f=fixture();f.open('classic');assertPair(f);
-  assert.match(f.element('gallery-before').src,/innenraum-vorher/);
-  f.press('End');assertPair(f);assert.match(f.element('gallery-before').src,/tankmulde-vorher/);
-  f.press('Home');assert.equal(f.element('gallery-pair').hidden,true);assert.equal(f.element('gallery-image').hidden,false);
-  assert.equal(f.element('gallery-source').textContent,'TIMS ARBEIT');
-  assert.match(f.element('gallery-image').src,/mercedes-profile/);
+test('Liebhaber gallery contains only the new Benz and resets after a paired project',()=>{
+  const f=fixture();f.open('paint');assertPair(f);f.open('classic');
+  assert.equal(f.element('gallery-pair').hidden,true);
+  f.press('Home');assert.match(f.element('gallery-title').textContent,/Liebhaberfahrzeug/);
+  for(let n=0;n<4;n++){
+    assert.equal(f.element('gallery-pair').hidden,true);
+    const src=f.element('gallery-image').src;
+    assert.match(src,/benz-liebhaber-/);assert.ok(fs.existsSync(path.join(root,src)));
+    assert.doesNotMatch(src,/tankmulde|mercedes-innenraum|mercedes-profile/);
+    if(n)assert.match(f.element('gallery-source').textContent,/ORIGINALFOTO/);
+    f.press('ArrowRight');
+  }
+  assert.equal(f.element('gallery-count').textContent,'01 / 04');
+  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  assert.doesNotMatch(html,/tank-compare|mercedes-profile-rekonstruiert|mercedes-innenraum-nachher/);
 });
 test('Closing a paired gallery restores the opener; a different project cannot retain the pair',()=>{
   const f=fixture(),opener=f.open('paint');

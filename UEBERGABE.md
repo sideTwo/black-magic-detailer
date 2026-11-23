@@ -1,6 +1,15 @@
 # Black Magic Detailer – Weiterarbeit ohne bisherigen Chat
 
-Stand: 17.11.2026. Diese Datei und die aktuellen Quelldateien haben Vorrang vor älteren, teils überholten Einträgen in README/AGENTS. Die Website läuft ohne Verbindung zu einem ChatGPT-/Codex-Account. Nur für neue KI-Generierung wäre ein eigener Zugang zum jeweiligen Werkzeug nötig.
+Stand: 23.11.2026. Diese Datei und die aktuellen Quelldateien haben Vorrang vor älteren, teils überholten Einträgen in README/AGENTS. Die Website läuft ohne Verbindung zu einem ChatGPT-/Codex-Account. Nur für neue KI-Generierung wäre ein eigener Zugang zum jeweiligen Werkzeug nötig.
+
+## Aktuelle Änderung vom 23.11.2026
+
+- Bilal überlässt die Umsetzung nach drei Vorschlägen Codex und erlaubt Bearbeitung/originalnahe Neugenerierung. Gewählt: ruhige große Gesamtansicht als Liebhaberfahrzeug, dazu Innenraum, Felge und echtes Lackdetail.
+- Der neue dunkle Benz ersetzt den weißen 190 E vollständig im aktiven Projektbereich und in der Galerie. Alte Dateien bleiben archiviert. Alte Innenraum-/Tankmuldenbelege gehören nicht zum neuen Auto; auch der bisherige Tankmulden-Schieber und sein isolierter JS-Code sind entfernt.
+- Vier neue WebPs: Außenfoto IMG_8998 dezent mit integriertem image_gen bearbeitet und Kennzeichen neutralisiert; IMG_9002/9004/8988 als unveränderte Originalmotive verkleinert/exportiert. Keine erfundene Vorher-/Nachher-Chronologie, keine Modell-/Baujahrbehauptung. KI-Retusche knapp am Projekt und im Impressum benannt.
+- Alle Animationen, Garagenbilder, Hotspots und anderen Referenzen unverändert. 26 Tests erfolgreich; Browser 1440/390, vier Galeriebilder, Schließen/Fokusrückkehr, kein Überlauf und keine Konsolenfehler geprüft.
+- Lokale Vorschau mit Kundenordner als Wurzel: http://127.0.0.1:4820/black-magic-github/ . HttpListener des gemeinsamen PowerShell-Helfers war hier nicht unterstützt; Node-Ersatz verwendet denselben Port und dieselbe Wurzel.
+- Historische Angaben unten zu vier Originalpaaren und 190 E sind dadurch überholt: aktiv bleiben zwei Lackkorrektur-Originalpaare und die neue vierteilige Liebhaberfahrzeug-Galerie.
 
 ## Morgen übernehmen
 

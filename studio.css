@@ -327,3 +327,20 @@
 .gallery-original{margin-top:8px}
 
 .project-moments.project-moments-single { grid-template-columns: minmax(0, 1fr); max-width: 620px; }
+
+/* Liebhaberfahrzeug: Gesamtansicht und echte Details desselben Benz. */
+.enthusiast-project .project-photo > img { object-position: 50% 64%; }
+.enthusiast-moments { grid-template-columns: 1.2fr .8fr; }
+.enthusiast-moments img { height: clamp(280px, 34vw, 430px); }
+.enthusiast-paint { min-width: 0; margin: 0; padding: 0; border: 0; background: transparent; color: var(--studio-ink); text-align: left; }
+.enthusiast-paint img { display: block; width: 100%; max-height: 580px; object-fit: contain; background: #101112; border-radius: 20px; }
+.enthusiast-paint > span { display: flex; justify-content: space-between; gap: 16px; padding: 16px 4px 0; font-size: .9375rem; line-height: 1.6; }
+.enthusiast-detail { align-items: center; }
+.enthusiast-note { margin-top: 28px; max-width: 760px; font-size: .8125rem; line-height: 1.65; color: var(--studio-dark-secondary); }
+@media(max-width:760px) {
+  .enthusiast-project .project-photo { aspect-ratio: 4 / 3; }
+  .enthusiast-project .photo-index { top: 14px; left: 14px; font-size: .6875rem; padding: 8px 12px; }
+  .enthusiast-project .photo-open { right: 14px; bottom: 14px; }
+  .enthusiast-moments { grid-template-columns: 1fr; gap: 28px; }
+  .enthusiast-moments img { height: auto; aspect-ratio: 4 / 3; }
+}
