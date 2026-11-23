@@ -96,3 +96,12 @@ Vor jedem Push `git fetch origin`, Stand vergleichen, nie Force-Push. Push auf `
 ## Shirtlogo vom 23.11.2026
 
 Auf Bilals Wunsch das vorhandene Black-Magic-Logo klein auf Tims linke Brust retuschiert. Neue Datei assets/tim-portrait-shirtlogo-v3.webp im Tim-Abschnitt und Kontaktporträt. Ursprüngliches Porträt erhalten; keine Animation geändert. Integriertes image_gen, PNG-Master privat im Codex-Arbeitsbereich, WebP 1086 × 1448.
+
+## Seitliche Hintergrundvideos vom 23.11.2026
+
+Bilal hat Variante 1 freigegeben. ambience.css/ambience.js ergänzen eine fixe, weich maskierte Randfläche unter den bestehenden Inhalten. Referenzen/Tim/FAQ links Wasser, Leistungen/Kontakt rechts Politur. Originale unverändert; keine neuen kostenpflichtigen Render. Quelle: private Artlist Nahaufnahmen/waesche-nah-1080p.mp4 ab 3,1 s für 2,8 s sowie politur-tattoo-1080p.mp4 ab 0,15 s für 2,6 s, jeweils vorwärts/rückwärts als ruhiger Loop; Exporte 768×432/24 fps/stumm, zusammen ca. 614 KiB. Poster zusammen 26 KiB.
+
+- Start im Hero ohne Hintergrund-MP4-Anforderung; erst im Inhaltsbereich wird der aktive Clip zugewiesen. Maximal ein Hintergrundvideo läuft; inaktive Seite, versteckter Tab und offene Galerie/Hauptfilm pausieren.
+- Pause-Taste unten rechts; lokale Präferenz bmd-ambient-paused, im Datenschutz erklärt. Handy bis 760 px, reduzierte Bewegung und Datensparmodus: nur Poster, keine automatische Videoanforderung. Bei nachträglicher Aktivierung pausiert ein schon geladener Clip.
+- KI-Visualisierung kurz am Hintergrund und Bildhinweise im Impressum. Hauptfilme, Hero, Pins, Fotos und Typografie unverändert. Bestehende Abschnittshintergründe nur gezielt durchlässig gemacht.
+- 29 Tests bestanden, davon drei neue Lifecycle-Prüfungen in tests/ambience.test.cjs (auch CI). Browser 1440/390: Bewegung/Seitenwechsel, Pause/Resume, Galerie- und Filmöffnung, mobile Null-Videoquellen, kein Überlauf/Konsolenfehler. Lesbarkeit/Hierarchie/Ruhe/Handy bewertet mit mindestens 4/5; reale Geräte/Safari weiter ungetestet.

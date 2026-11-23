@@ -1,0 +1,30 @@
+/* A quiet moving edge around the existing photographs and reading area. */
+.ambient-stage { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; opacity: 0; transition: opacity .7s ease; }
+.ambient-stage.is-visible { opacity: 1; }
+.ambient-panel { position: absolute; top: 0; bottom: 0; width: min(46vw, 720px); opacity: 0; transition: opacity 1s ease; }
+.ambient-panel.is-active { opacity: .72; }
+.ambient-panel--left { left: 0; mask-image: linear-gradient(90deg, #000 0%, #000b 35%, transparent 100%); }
+.ambient-panel--right { right: 0; mask-image: linear-gradient(270deg, #000 0%, #000b 35%, transparent 100%); }
+.ambient-panel img, .ambient-panel video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% center; filter: saturate(.3) brightness(.66); }
+.ambient-panel video { opacity: 0; transition: opacity .5s ease; }
+.ambient-panel video.is-playing { opacity: 1; }
+.ambient-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(#0b0c0c99, transparent 25%, transparent 75%, #0b0c0c99); }
+.ambient-enabled main { position: relative; z-index: 1; }
+.ambient-enabled .studio-section { background: linear-gradient(90deg, #0b0c0c66, #0b0c0cf5 32%, #0b0c0cf5 68%, #0b0c0c66); }
+.ambient-enabled .studio-section.light { background: linear-gradient(90deg, #11110f66, #11110ff5 32%, #11110ff5 68%, #11110f66); }
+.ambient-toggle { position: fixed; right: 20px; bottom: 18px; z-index: 95; min-height: 44px; padding: 10px 16px; border: 1px solid #c9ab7755; border-radius: 100px; background: #101112ee; color: #eeeae2; font: 500 .875rem/1.4 Manrope, sans-serif; cursor: pointer; box-shadow: 0 4px 24px #0005; }
+.ambient-toggle:focus-visible { outline: 3px solid #c9ab77; outline-offset: 4px; }
+.ambient-toggle[hidden] { display: none; }
+@media(max-width:760px) {
+  .ambient-panel { width: 60vw; }
+  .ambient-panel.is-active { opacity: .3; }
+  .ambient-panel video { display: none; }
+  .ambient-enabled .studio-section, .ambient-enabled .studio-section.light { background: linear-gradient(90deg,#0b0c0c99,#0b0c0cf5 30%,#0b0c0cf5 70%,#0b0c0c99); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .ambient-stage, .ambient-panel, .ambient-panel video { transition: none; }
+  .ambient-panel video { display: none; }
+}
+
+.ambient-note { position: absolute; left: 76px; bottom: 24px; z-index: 2; color: #bfbab1; font: 400 .8125rem/1.5 Manrope,sans-serif; text-shadow: 0 1px 6px #000; }
+@media(max-width:760px) { .ambient-note { left: 70px; bottom: 18px; font-size: .75rem; } }

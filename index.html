@@ -37,8 +37,15 @@
   <link rel="stylesheet" href="services.css?v=leistungen-20261116">
   <script src="garage-media.js?v=uebergabe-20261117-v7" defer></script><script src="garage-mobile.js?v=garage-104-durchgehend" defer></script><script src="video-start.js?v=20261116-1" defer></script><script src="garage.js?v=audit-20261117-v8" defer></script><script src="services.js?v=leistungen-20261116" defer></script><script src="app.js?v=benz-20261123" defer></script>
   <script src="fullscreen.js?v=garage-98" defer></script>
+  <link rel="stylesheet" href="ambience.css?v=20261123-1">
+  <script src="ambience.js?v=20261123-1" defer></script>
 </head>
 <body>
+<div class="ambient-stage" id="ambient-background" aria-hidden="true"><span class="ambient-note">KI-Visualisierung</span>
+  <div class="ambient-panel ambient-panel--left"><img src="assets/ambience/wasser-poster-v1.webp" alt="" width="768" height="432" decoding="async" loading="lazy"><video data-src="assets/ambience/wasser-loop-v1.mp4" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture></video></div>
+  <div class="ambient-panel ambient-panel--right"><img src="assets/ambience/politur-poster-v1.webp" alt="" width="768" height="432" decoding="async" loading="lazy"><video data-src="assets/ambience/politur-loop-v1.mp4" muted loop playsinline preload="none" tabindex="-1" disablepictureinpicture></video></div>
+</div>
+<button class="ambient-toggle" type="button" aria-controls="ambient-background" aria-pressed="false" hidden>Hintergrund pausieren</button>
 <a class="skip" href="#projekte">Zum Inhalt</a>
 <header class="header">
   <a class="brand" href="#start" aria-label="Black Magic Detailer Startseite"><img class="brand-logo" src="assets/brand-logo-v2.svg" alt="Black Magic Detailer" width="770" height="365"></a>
