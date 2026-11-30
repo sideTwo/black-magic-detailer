@@ -24,7 +24,7 @@ Im Tim-Abschnitt auf Bilals Wunsch wieder das stehende Porträt (assets/tim-port
 
 Vorschau: https://sidetwo.github.io/black-magic-detailer/ . Der Zugriff auf GitHub selbst muss über das eigene Konto bzw. die vorhandene Repository-Berechtigung möglich sein; die Codex-Sitzung überträgt keine Anmeldedaten.
 
-Bestätigte Kontakt-E-Mail (Bilal, 17.11.2026): `info@black-detailer-mannheim.de`. Diese Adresse steht im Kontakt, im FAQ-Mail-Link, im Impressum und im Datenschutz. Die bisherige web.de-Adresse nicht wieder einsetzen. Website-Domain und Hosting bleiben gesondert zu bestätigen.
+Aktuelle Kontakt-E-Mail (Bilal, Domainkorrektur 30.11.2026): `info@black-magic-detailer.de`. Diese Adresse steht im Kontakt, im FAQ-Mail-Link, im Impressum und im Datenschutz. Die bisherige web.de-Adresse nicht wieder einsetzen. Website-Domain und Hosting bleiben gesondert zu bestätigen.
 
 ## Maßgebliche Dateien
 
@@ -105,3 +105,8 @@ Bilal hat Variante 1 freigegeben. ambience.css/ambience.js ergänzen eine fixe, 
 - Pause-Taste unten rechts; lokale Präferenz bmd-ambient-paused, im Datenschutz erklärt. Handy bis 760 px, reduzierte Bewegung und Datensparmodus: nur Poster, keine automatische Videoanforderung. Bei nachträglicher Aktivierung pausiert ein schon geladener Clip.
 - KI-Visualisierung kurz am Hintergrund und Bildhinweise im Impressum. Hauptfilme, Hero, Pins, Fotos und Typografie unverändert. Bestehende Abschnittshintergründe nur gezielt durchlässig gemacht.
 - 29 Tests bestanden, davon drei neue Lifecycle-Prüfungen in tests/ambience.test.cjs (auch CI). Browser 1440/390: Bewegung/Seitenwechsel, Pause/Resume, Galerie- und Filmöffnung, mobile Null-Videoquellen, kein Überlauf/Konsolenfehler. Lesbarkeit/Hierarchie/Ruhe/Handy bewertet mit mindestens 4/5; reale Geräte/Safari weiter ungetestet.
+## Kontakt und Hintergrund-Loops vom 30.11.2026
+
+Bilal korrigiert die Mail-Domain auf black-magic-detailer.de; vorhandenes info als Postfachname beibehalten. Aktuell info@black-magic-detailer.de in Kontakt, FAQ-Mail-Link, Impressum und Datenschutz. Die frühere Mannheim-Adresse ist überholt. Keine Postfachanlage oder Zustellprobe durchgeführt.
+
+Loop war bereits gesetzt; Tims gelegentlicher Stillstand war im Browser nicht reproduzierbar. Der bisherige Controller startete unerwartet pausierte Clips nur beim nächsten Scroll-/Resize-Ereignis erneut. Jetzt automatische Prüfung alle 1,5 s, expliziter Neustart am Ende, Wiederaufnahme bei Seiten-/Online-Rückkehr. Bei sechs Sekunden unverändertem Medienzeitpunkt begrenztes Neuladen (maximal zwei Versuche pro Stillstand, 15 s Abstand). Bewusstes Pausieren, Galerie/Film, versteckter Tab und statische Mobil-/Reduced-Motion-/Datensparmodi bleiben ausgenommen. Originalvideos unverändert. Cacheversion ambience.js=20261130-1.
