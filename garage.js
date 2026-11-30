@@ -452,7 +452,10 @@
       if (location.hash !== `#${entry.id}`) history.pushState(null, '', `#${entry.id}`);
       entry.scrollIntoView({ block: 'start', behavior: reduced.matches ? 'instant' : 'smooth' });
       entry.querySelector('summary').focus({ preventScroll: true });
-    } else if (!dialog.dataset.contactExit) opener?.focus({ preventScroll: true });
+    } else if (!dialog.dataset.contactExit) {
+      scene.scrollIntoView({ block: 'start', behavior: 'instant' });
+      opener?.focus({ preventScroll: true });
+    }
     delete dialog.dataset.contactExit;
   });
   document.addEventListener('keydown', event => {
