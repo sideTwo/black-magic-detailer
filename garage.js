@@ -47,6 +47,20 @@
   const steps = document.querySelector('#film-steps');
   const contact = document.querySelector('#film-contact');
   const learn = document.querySelector('#film-learn');
+  const playerActions = dialog.querySelector('.cinema-bottom');
+  playerActions.classList.add('film-player-actions');
+  playerActions.prepend(learn);
+  playerActions.append(document.querySelector('#cinema-close'));
+  learn.firstChild.textContent = 'Mehr erfahren ';
+  learn.setAttribute('aria-label', 'Warum diese Aufbereitung funktioniert');
+  const conciseCopy = {
+    polish: 'Die Maschine arbeitet in überlappenden Bahnen. Feine Schleifkörper glätten leichte Defekte im Klarlack. Tiefe Kratzer lassen sich nicht beliebig entfernen.',
+    wheels: 'Reiniger kann sich bei eisenhaltigem Schmutz violett färben. Die Bürste unterstützt das Lösen, Wasser spült die Rückstände ab. Einwirkzeit verkürzt.',
+    leather: 'Eine weiche Bürste arbeitet den Reinigungsschaum in kreisenden Bewegungen in die Sitzfläche ein.',
+    cargo: 'Lose Partikel werden abgesaugt. Danach richtet die Bürste den Teppichflor aus. Unterschiedliche Richtungen erzeugen das helle und dunkle Muster.',
+    wash: 'Tenside helfen, Straßenfilm anzulösen. Schaum hält den Reiniger auf der Fläche; Wasser spült ihn samt Schmutz ab. Danach folgt die Handwäsche. Einwirkzeit verkürzt.',
+    ceramic: 'Auf versiegeltem Lack bilden sich Wasserperlen. Tropfen verbinden sich und rollen über die geneigte Oberfläche ab.'
+  };
   const comparison = document.querySelector('#film-compare');
   const compareEntry = document.querySelector('#film-compare-cta');
   const paintRange = document.querySelector('#paint-range');
@@ -311,7 +325,8 @@
       paintRange.value = 50; updatePaint();
     }
     document.querySelector('#film-title').textContent = step.title;
-    document.querySelector('#film-description').textContent = step.description;
+    document.querySelector('#film-description').textContent = step.before ? step.description :
+      (selected === 'polish' && index === 2 ? conciseCopy.ceramic : conciseCopy[selected] || step.description);
     document.querySelector('#film-pending-text').textContent = step.pending || '';
     video.poster = step.poster;
     video.loop = step.loop !== false;
@@ -379,7 +394,7 @@
     if (!dialog.open) {
       inlineCinema = true;
       if (inlineCinema) {
-        garage.querySelector('.garage-controls').before(dialog);
+        scene.append(dialog);
         scene.append(filmScreen);
         filmScreen.classList.add('garage-inline-screen');
         dialog.classList.add('cinema-embedded');
@@ -387,13 +402,15 @@
         garage.classList.add('has-inline-film');
       }
     }
+    scene.scrollIntoView({ block: 'start', behavior: 'instant' });
     positionCinema(origin);
     launchers.forEach(button => button.classList.toggle('selected', button.dataset.garageService === key));
     document.querySelector('#film-eyebrow').textContent = service.eyebrow;
     document.querySelector('#film-service-title').textContent = service.title.replace('Außenwäsche', 'Außen\u200bwäsche');
     document.querySelector('#film-service-copy').textContent = service.description;
     contact.dataset.service = service.service;
-    contact.querySelector('.film-contact-label').textContent = `${service.title} anfragen`;
+    contact.querySelector('.film-contact-label').textContent = 'Anfragen';
+    contact.setAttribute('aria-label', `${service.title} anfragen`);
     steps.replaceChildren();
     service.steps.forEach((step, index) => {
       const button = document.createElement('button'); button.type = 'button';
