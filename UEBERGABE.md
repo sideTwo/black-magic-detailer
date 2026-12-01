@@ -126,3 +126,7 @@ Prüfung dieser Korrektur: 31 bestehende Tests erfolgreich. Leder am Desktop und
 Bilal beauftragt die Rückkehr zur vorhandenen Originalauflösung. garage.js verwendet bei mehr als 760 CSS-Pixeln die Originalquelle aus garage-media.js; bis 760 px oder bei aktivem Datensparmodus die kleineren Exporte aus garage-mobile.js. Politur, Leder und Keramik damit wieder in vorhandener 4K-Auflösung auf Desktop; Felgen, Kofferraum und Außenwäsche haben weiterhin ihre vorhandenen 1080p-Gesamtfilme. Keine Videos neu kodiert oder hochskaliert. Textüberlagerung und übriges Layout unverändert. Cache garage.js: quality-20261201-1.
 
 Prüfung: 32 Tests erfolgreich, einschließlich Desktop-/Handy-/Datenspar-Auswahl. Im Browser Leder, Politur und Keramik mit 3840×2160 und laufender Wiedergabe bestätigt; Handy-Leder mit 1920×1080 bestätigt.
+
+## Lackfoto-Rahmen vom 01.12.2026
+
+Bilal beanstandet breite dunkle Seitenflächen neben dem Hochformat-Lackfoto. Ursache: Bildbreite 100% bei max-height 580px und contain. .enthusiast-paint ist jetzt maximal 435px breit und zentriert; das Bild folgt mit height:auto seinem originalen 3:4-Format. Keine Bildbearbeitung oder Motivbeschneidung. Browser Desktop 435×580, Handy ca.330×440, kein horizontaler Überlauf; Galerie öffnet und schließt. Cache studio.css: paint-frame-20261201-1.
