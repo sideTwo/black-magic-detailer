@@ -34,7 +34,7 @@ Aktuelle Kontakt-E-Mail (Bilal, Domainkorrektur 30.11.2026): `info@black-magic-d
 | `app.js` | Projektgalerien, echte Vergleichspaare, Originalumschalter, Anfrage |
 | `studio.css` | Layout unter der Garage, Referenzkacheln und Galerien |
 | `garage-media.js` | Aktive sechs Filmabläufe und Lackbild-Vergleich |
-| `garage-mobile.js` | Passende kleinere Videoquellen, auch auf Desktop verwendet |
+| `garage-mobile.js` | Kleinere Videoquellen für Handy und Datensparmodus |
 | `garage.js`, `video-start.js`, `garage.css` | Garagenlayout, Hotspots und gepufferter Videostart ab Sekunde 0 |
 | `services.js`, `services.css` | Auswahl der neun Leistungen |
 | `impressum.html` | Impressum und Bildhinweise |
@@ -120,3 +120,9 @@ Bilal möchte die Animation ohne vorheriges Scrollen schließen. Die vorhandene 
 Bilal hat die reservierte Lesespalte ausdrücklich abgelehnt: Die Animation soll bildfüllend bleiben, Text mit transparentem Kontrast direkt darüber. film-layout.css stellt den Film wieder über die volle Playerfläche dar (cover, auch mobil). Kurze Textkarten haben einen halbtransparenten dunklen Hintergrund und liegen am Rand; Politur/Kofferraum rechts, übrige links. Bedienelemente und Zur Garage bleiben ohne Scrollen erreichbar. Keine Mediendateien geändert. garage.js setzt die Kategorie für die Kartenposition.
 
 Prüfung dieser Korrektur: 31 bestehende Tests erfolgreich. Leder am Desktop und bei 390×844 visuell geprüft, Film füllt die Fläche, transparenter Hintergrund bestätigt, kein horizontaler Überlauf, Rückweg funktioniert. Physische Geräte/Safari nicht separat geprüft. Cache garage.js und film-layout.css: overlay-20261201-2. Die frühere Lesespalte und deren Prüfaussagen gelten nicht für diesen Stand.
+
+## Originalauflösung auf großen Bildschirmen vom 01.12.2026
+
+Bilal beauftragt die Rückkehr zur vorhandenen Originalauflösung. garage.js verwendet bei mehr als 760 CSS-Pixeln die Originalquelle aus garage-media.js; bis 760 px oder bei aktivem Datensparmodus die kleineren Exporte aus garage-mobile.js. Politur, Leder und Keramik damit wieder in vorhandener 4K-Auflösung auf Desktop; Felgen, Kofferraum und Außenwäsche haben weiterhin ihre vorhandenen 1080p-Gesamtfilme. Keine Videos neu kodiert oder hochskaliert. Textüberlagerung und übriges Layout unverändert. Cache garage.js: quality-20261201-1.
+
+Prüfung: 32 Tests erfolgreich, einschließlich Desktop-/Handy-/Datenspar-Auswahl. Im Browser Leder, Politur und Keramik mit 3840×2160 und laufender Wiedergabe bestätigt; Handy-Leder mit 1920×1080 bestätigt.

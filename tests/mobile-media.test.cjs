@@ -39,3 +39,16 @@ test('main-page local links, anchors and assets resolve without duplicate IDs',(
     }
   }
 });
+
+test('large screens select originals; phones and data saving select compact exports',()=>{
+  const code=fs.readFileSync(path.join(root,'garage.js'),'utf8');
+  const declaration=code.match(/const filmSource = [\s\S]*?;/)[0];
+  for(const [phone,saveData] of [[false,false],[true,false],[false,true],[true,true]]){
+    const env={window:{BMD_MOBILE:context.window.BMD_MOBILE,matchMedia:()=>({matches:phone})},navigator:{connection:{saveData}}};
+    vm.runInNewContext(declaration+';window.choose=filmSource;',env);
+    for(const service of Object.values(context.window.BMD_GARAGE))for(const step of service.steps){
+      if(!step.video)continue;
+      assert.equal(env.window.choose(step.video),phone||saveData?context.window.BMD_MOBILE[step.video]||step.video:step.video);
+    }
+  }
+});

@@ -17,8 +17,10 @@
   const cinemaHome = document.createComment('Garage cinema');
   dialog.before(cinemaHome);
   let inlineCinema = false;
-  // Use the existing lighter 1080p encodes on desktop as well as phones.
-  const filmSource = source => window.BMD_MOBILE?.[source] || source;
+  // Keep original resolution on large screens; phones and data saving use compact exports.
+  const filmSource = source => (window.matchMedia('(max-width: 760px)').matches || navigator.connection?.saveData)
+    ? window.BMD_MOBILE?.[source] || source
+    : source;
   const video = document.querySelector('#service-film');
   const loadingCover = document.createElement('img');
   loadingCover.className = 'film-loading-cover'; loadingCover.alt = '';
