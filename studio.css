@@ -344,3 +344,14 @@
   .enthusiast-moments { grid-template-columns: 1fr; gap: 28px; }
   .enthusiast-moments img { height: auto; aspect-ratio: 4 / 3; }
 }
+
+/* Legal links must remain clear on the dark footer, including on phones. */
+.footer .footer-bottom { color: #ded8ce; font-size: .9375rem; line-height: 1.8; }
+.footer .footer-bottom a { display: inline-flex; align-items: center; min-height: 44px; color: #eeeae2; font-weight: 600; text-decoration: underline; text-decoration-color: #c9ab77; text-underline-offset: .22em; padding-inline: 3px; }
+.footer .footer-bottom a:hover, .footer .footer-bottom a:focus-visible { color: #e2c38d; }
+.footer .footer-bottom a:focus-visible { outline: 2px solid #e2c38d; outline-offset: 3px; border-radius: 2px; }
+
+/* Keep the footer above the fixed ambient video, as main already is. */
+.ambient-enabled .footer { position: relative; z-index: 1; background: #0b0c0c; }
+
+.footer { padding-bottom: 80px; }

@@ -39,7 +39,7 @@
   const galleryOriginal=document.getElementById('gallery-original');
   const projectGalleries={
     classic:{title:'Mercedes-Benz · Liebhaberfahrzeug',photos:[
-      ['benz-liebhaber-aussen-retusche-v1','Ein Liebhaberfahrzeug im Ganzen. Außenaufnahme dezent KI-nachbearbeitet; Kennzeichen neutralisiert.','Dunkelblaues Mercedes-Benz Cabriolet mit Stoffverdeck und silbernen Felgen'],
+      ['benz-liebhaber-aussen-studio-v2','Ein Liebhaberfahrzeug im Ganzen. Außenaufnahme mit KI in einen Studiohintergrund gesetzt; Kennzeichen neutralisiert.','Dunkelblaues Mercedes-Benz Cabriolet mit Stoffverdeck und silbernen Felgen'],
       ['benz-liebhaber-innenraum-original-v1','Leder, Holz und der eigene Charakter dieses Innenraums. Originalaufnahme von Tim.','Mercedes-Innenraum mit Holzlenkrad, Holzkonsole und schwarzem Leder','original'],
       ['benz-liebhaber-felge-original-v1','Felge und V12-Emblem im Detail. Originalaufnahme von Tim.','Silberne Felge und V12-Emblem am dunkelblauen Mercedes','original'],
       ['benz-liebhaber-lack-original-v1','Lackunterschied unter der Prüfleuchte: eine Originalaufnahme von Tim.','Dunkler Lack mit unterschiedlich ausgeprägten Waschspuren unter der Prüfleuchte','original']

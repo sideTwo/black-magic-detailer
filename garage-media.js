@@ -13,7 +13,7 @@ window.BMD_GARAGE = {
     continuous: true,
     description: 'Vom ersten Polierzug bis zur klaren Reflexion. Entdecke die Arbeit am Lack und das Finish danach.',
     steps: [
-      { title: 'Die Politur', label: 'Polieren', video: 'assets/garage/politur-gesamt-v6-smooth-4k.mp4', loop: false, poster: 'assets/garage/tim-garage-rekonstruiert-v23-1080.webp', description: 'Die Maschine wird in überlappenden Bahnen über die Haube geführt. Feine Schleifkörper gleichen leichte Defekte in der obersten Lackschicht aus. So werden Reflexionen wieder klarer; tiefe Kratzer lassen sich nicht beliebig auspolieren.' },
+      { title: 'Die Politur', label: 'Polieren', video: 'assets/garage/politur-gesamt-v6-smooth-4k.mp4', loop: false, poster: 'assets/garage/tim-garage-gesicht-v24-1080.webp', description: 'Die Maschine wird in überlappenden Bahnen über die Haube geführt. Feine Schleifkörper gleichen leichte Defekte in der obersten Lackschicht aus. So werden Reflexionen wieder klarer; tiefe Kratzer lassen sich nicht beliebig auspolieren.' },
       { title: 'Gleiches Licht. Klareres Lackbild.', label: 'Vorher / Nachher', video: null, poster: 'assets/garage/lack-nachher-v3-rekonstruiert-v2.webp', before: 'assets/garage/lack-vorher-v3-rekonstruiert-v2.webp', after: 'assets/garage/lack-nachher-v3-rekonstruiert-v2.webp', description: 'Unter gleicher Prüfleuchte: Feine Waschkratzer streuen das Licht um den Lichtpunkt. Nach der Korrektur zeigt der glatte Klarlack ruhigere, klarere Reflexionen. Ziehe den Regler für den Vergleich.' },
       { ...ceramicComparison, label: 'Keramik' }
     ]
@@ -53,7 +53,7 @@ window.BMD_GARAGE = {
     title: 'Keramik', eyebrow: 'KERAMIKVERSIEGELUNG', service: 'Keramikversiegelung',
     continuous: true,
     description: 'Vom Kotflügel in die nahe Makroaufnahme: Wasser trifft auf glatten Lack und bildet sichtbare Perlen.',
-    steps: [{ ...ceramicComparison, video: 'assets/garage/keramik-gesamt-makro-v9-smooth-4k.mp4', poster: 'assets/garage/tim-garage-rekonstruiert-v23-1080.webp' }]
+    steps: [{ ...ceramicComparison, video: 'assets/garage/keramik-gesamt-makro-v9-smooth-4k.mp4', poster: 'assets/garage/tim-garage-gesicht-v24-1080.webp' }]
   }
 };
 })();

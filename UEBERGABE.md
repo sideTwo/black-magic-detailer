@@ -130,3 +130,11 @@ Prüfung: 32 Tests erfolgreich, einschließlich Desktop-/Handy-/Datenspar-Auswah
 ## Lackfoto-Rahmen vom 01.12.2026
 
 Bilal beanstandet breite dunkle Seitenflächen neben dem Hochformat-Lackfoto. Ursache: Bildbreite 100% bei max-height 580px und contain. .enthusiast-paint ist jetzt maximal 435px breit und zentriert; das Bild folgt mit height:auto seinem originalen 3:4-Format. Keine Bildbearbeitung oder Motivbeschneidung. Browser Desktop 435×580, Handy ca.330×440, kein horizontaler Überlauf; Galerie öffnet und schließt. Cache studio.css: paint-frame-20261201-1.
+
+## Benz, Porträt und Footer vom 01.12.2026
+
+Bilal liefert erneut die Benz-Außenaufnahme und das stehende Daumen-Porträt: Benz möglichst originalgetreu vor passenden Hintergrund setzen, Brustlogo kleiner, Hero-Gesicht mehr wie im Porträt. Integriertes Imagegen: Benz vor ruhigem dunklem Studiohintergrund (assets/projects/benz-liebhaber-aussen-studio-v2.webp), Porträtlogo ungefähr 65% (assets/tim-portrait-shirtlogo-v4.webp), Hero-Gesicht anhand des Porträts (assets/garage/tim-garage-gesicht-v24-1080.webp). Nicht pixelidentische generative Bearbeitung; keine neuen oder bearbeiteten Filme. Hero-Ausgabe 1672×941, Webexport passend zur bisherigen 1920×1080-Komposition; kein neuer 4K-Render. Bestehende 4K-Quellenwahl bleibt aktiv. Alte Assets bleiben erhalten. Projekt-/Galeriebild und Hero-Poster konsistent aktualisiert, Bildhinweise angepasst.
+
+Footerursache: fixed ambient-stage z-index 0 wurde über dem unpositionierten Footer gezeichnet. Footer jetzt position:relative/z-index:1 mit deckendem dunklem Hintergrund. Links 15px, hell #eeeae2 auf #0b0c0c (Kontrast 16,33:1), Trefferhöhe 44px und Unterstreichung; 80px unterer Abstand zu schwebenden Bedienelementen.
+
+32 Tests erfolgreich, Browser Desktop/390px: Hero, unveränderte Leder-4K-Wiedergabe, Benzmotiv und Galerie, verkleinertes Porträtlogo, Impressumslink und mobiler Footer ohne Überdeckung/Überlauf geprüft, keine Konsolenfehler. Bilddateien und Bearbeitungsanweisungen im Codex-Arbeitsbereich outputs/bildbearbeitungen-20261201.md. Cache studio.css portrait-benz-20261201-1, garage-media.js portrait-20261201-1, app.js benz-studio-20261201-1.
