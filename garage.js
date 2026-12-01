@@ -388,6 +388,7 @@
     }
     const origin = scene.getBoundingClientRect();
     selected = key;
+    garage.dataset.filmService = key;
     // A comparison shortcut inside the panel must keep the original return
     // target: its own button becomes hidden when the comparison opens.
     if (!dialog.contains(source)) opener = source;
